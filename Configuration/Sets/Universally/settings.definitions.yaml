@@ -1,0 +1,11 @@
+categories:
+  universally:
+    label: 'Universally'
+
+settings:
+  universally.publicKey:
+    label: 'Public project key'
+    description: 'Paste the public key from Universally. Leave it blank to disable the switcher.'
+    category: universally
+    type: string
+    default: ''

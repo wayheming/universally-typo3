@@ -1,0 +1,13 @@
+# Read the key as data so it is never interpreted as TypoScript source.
+[site("settings") && site("settings").get("universally.publicKey", "") matches "/^(pk_)?[a-f0-9]{32}$/D"]
+    page.headerData.17943 = TEXT
+    page.headerData.17943 {
+        data = siteSettings:universally.publicKey
+        replacement.10 {
+            search = /^pk_/
+            replace =
+            useRegExp = 1
+        }
+        wrap = <script src="https://scripts.universally.com/p/|/s.js" async></script>
+    }
+[END]
