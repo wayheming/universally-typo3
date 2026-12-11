@@ -4,7 +4,7 @@ Translate public TYPO3 pages and add a language switcher. The extension is free 
 
 ## Requirements
 
-- TYPO3 13.4 LTS and PHP 8.2 or later
+- TYPO3 13.4 LTS or 14.3 LTS, PHP 8.2 or later
 - A public TYPO3 website that Universally can fetch without a login
 - A Universally project using JavaScript serving mode
 
